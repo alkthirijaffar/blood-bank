@@ -1,0 +1,15 @@
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood Bank Sys.csproj.AssemblyReference.cache
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood Bank Sys.csproj.SuggestedBindingRedirects.cache
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood_Bank_Sys.Properties.Resources.resources
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood Bank Sys.csproj.GenerateResource.cache
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood Bank Sys.csproj.CoreCompileInputs.cache
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\bin\Debug\Blood Bank Sys.exe.config
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\bin\Debug\Blood Bank Sys.exe
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\bin\Debug\Blood Bank Sys.pdb
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood Bank Sys.exe
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood Bank Sys.pdb
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood_Bank_Sys.DnationsForm.resources
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood_Bank_Sys.DonorsForm.resources
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood_Bank_Sys.BloodStockForm.resources
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood_Bank_Sys.RequestsForm.resources
+D:\Bloon Bank Sys\Blood Bank Sys\Blood Bank Sys\obj\Debug\Blood_Bank_Sys.Reception.resources
